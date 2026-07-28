@@ -59,7 +59,7 @@ while True:
                 print(f"{index}. {task}")
             try:
                 del_value = int(input("enter number to delete:"))-1
-                if 0 <= del_value <= len(to_do):
+                if 0 <= del_value < len(to_do):
                     task_del = to_do.pop(del_value)
                     print(f"Success! {task_del} Removed")
                 else:
